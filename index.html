@@ -337,7 +337,7 @@ h3{margin:10px 0 2px;font-family:"Alegreya SC",Georgia,serif;font-size:15px;font
           <li><b>Bier:</b> Die Brauerei braucht Getreide und <b>Hopfen</b> aus dem Hopfengarten (3 Getreide + 1 Hopfen = 4 Bier). Fehlt der Hopfen, braut sie nur Dünnbier: 2 Bier aus 3 Getreide. Ein Hopfengarten reicht ungefähr für eine Brauerei.</li>
           <li><b>Honig:</b> Die Imkerei liefert Honig als eigene Ware. Die Leute essen ihn (das zählt als eigene Nahrungsquelle für die Abwechslung), was übrig ist, kauft das Handelshaus.</li>
           <li><b>Nachwachsend:</b> Wald wächst kaum von selbst. Ein Förster pflanzt nach, Bäume brauchen Jahre. Erz und Stein an der Oberfläche gehen aus — das Bergwerk fördert unbegrenzt weiter.</li>
-          <li><b>Gekauft:</b> beim Wanderhändler oder über das Handelshaus aus den Städten.</li>
+          <li><b>Gekauft:</b> beim Wanderhändler oder über das Handelshaus aus den Städten. Gehen Holz oder Nägel aus (unter 12 Nägel und keine besetzte Schmiede), kommt der Händler öfter und hat sicher Holz bzw. Nägel dabei — gegen Holz und Stein oder Gulden, nicht geschenkt.</li>
         </ul>
 
         <h3>Woher kommen Gulden?</h3>
@@ -2392,7 +2392,7 @@ function newDay(d){
       toast(lost?`Winter. ${lost} Beete mit Unreifem sind erfroren.`:'Winter. Die Häuser brauchen jetzt Brennholz.','warn');}
     consumeGoods();
     rollEvent();pevRoll();
-    if(dayNo()>=40&&Math.random()<(viehNot()||holzNot()?0.75:0.42))EVENTS.haendler();
+    if(dayNo()>=40&&Math.random()<(viehNot()||holzNot()||nagelNot()?0.75:0.42))EVENTS.haendler();
   }
   if(d%5===0&&d>0){eat();trinken();if(sea===3){heat();feedCows();}}
   if(d%10===3)toolWear();
@@ -3293,10 +3293,17 @@ function haendlerStadt(r){
 function holzNot(){
   return (G.res.holz||0)<10;   // Holz leer: der Händler kommt öfter und führt Holz
 }
+// Nagelnot (v88): zu wenig Naegel fuer Erzgrube, Schmelzhuette und Schmiede (je 4) und noch keine
+// besetzte Schmiede. Ohne Hilfe ist das eine Sackgasse, vor allem auf Hart. Dann kommt der Haendler
+// oefter, und es ist sicher einer mit Naegeln (Boehmen oder Bayern) - gegen Holz und Stein, nicht gratis.
+function nagelNot(){
+  return (G.res.naegel||0)<12&&!staffed('schmiede');
+}
 function wanderHaendler(){
   if(VIS||(G.quar||0)>dayNo())return;
   const mitHolz=HERKUNFT.filter(x=>x.w.includes('holz'));
-  const h=(viehNot()&&Math.random()<0.5)?HERKUNFT[1]:holzNot()?pick(mitHolz):pick(HERKUNFT);
+  const mitNagel=HERKUNFT.filter(x=>x.w.includes('naegel')&&(!holzNot()||x.w.includes('holz')));
+  const h=(viehNot()&&!nagelNot()&&Math.random()<0.5)?HERKUNFT[1]:nagelNot()?pick(mitNagel):holzNot()?pick(mitHolz):pick(HERKUNFT);
   visiting(['haendlerwagen','haendler'],['handel','markt','lager'],()=>haendlerPopup(h),tr`Ein Händler aus ${h.n} fährt mit seinem Wagen ins Dorf.`,{label:tr`Händler aus ${h.n}`,gone:tr`Der Händler aus ${h.n} ist weitergezogen.`});
 }
 function haendlerPopup(h){
@@ -3312,6 +3319,7 @@ function haendlerPopup(h){
       if(!auswahl.includes(k))auswahl.push(k);
     }
     if(holzNot()&&h.w.includes('holz')&&!auswahl.includes('holz'))auswahl[auswahl.length-1]='holz';
+    if(nagelNot()&&h.w.includes('naegel')&&!auswahl.includes('naegel'))auswahl[auswahl[0]==='holz'?1:0]='naegel';
   }
   const teuer=0.85+Math.random()*0.35;   // der eine feilscht besser als der andere
   const wahl=[];

@@ -1,5 +1,14 @@
 # Patch Notes
 
+## v88 — Keine Nagel-Sackgasse mehr
+
+- **Nagelnot:** Liegen weniger als 12 Nägel im Lager und ist noch keine Schmiede besetzt, kommt der Wanderhändler öfter (75 % statt 42 % je Monat), und es ist immer einer mit Nägeln (Böhmen oder Bayern). Die 30 Nägel stehen dann sicher im Angebot.
+- **Nicht gratis:** Bezahlt wird wie bisher mit Holz und Stein. Wer nichts davon hat, muss erst etwas verkaufen. Der Mangel bleibt spürbar, aber das Spiel bleibt spielbar.
+- **Warum:** Auf Hart startet man mit 30 Nägeln, dazu 10 aus dem Auftrag „Schilf fürs Dach“. Bis zur eigenen Schmiede (Erzgrube, Schmelzhütte, Schmiede je 4 Nägel) braucht ein normaler Aufbau rund 46. Bisher hatte im Schnitt nur jeder fünfte Händler Nägel dabei, also etwa einer im Jahr.
+- Fehlen Holz und Nägel gleichzeitig, bringt der Händler beides.
+- Sobald 12 Nägel da sind oder die Schmiede besetzt ist, gilt wieder das normale Sortiment.
+- Anleitung ergänzt. Keine neuen Spielstand-Felder, alte Stände laden unverändert.
+
 ## v87 — Grundherr werden, Teil 3: Herrenhof und 1848
 
 - **Herrenhof:** Neues Gebäude unter „Gemeinde“, nur mit Herrschaft und nur einmal (20 Bretter, 30 Stein, 8 Nägel, 10 Dach). Ohne Herrschaft ist er unsichtbar.
