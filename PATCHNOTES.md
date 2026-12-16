@@ -1,5 +1,12 @@
 # Patch Notes
 
+## v89 — Holzfäller halten sich an die Markierung
+
+- **Fehler:** Rot markierte Bäume zählten nur sechs Felder näher. Weil der Holzfäller keinen Umkreis hat, war fast immer ein unmarkierter Baum bei der Hütte näher, und der markierte Wald blieb stehen.
+- **Jetzt:** Ist ein rot markierter Baum ausgewachsen und erreichbar, geht er immer vor, auch wenn er weiter weg ist. Erst wenn keiner mehr geht, fällt der Holzfäller den nächsten unmarkierten. Grün geschützte rührt er wie bisher nie an.
+- **Markier-Leiste:** zeigt jetzt, wie viele der markierten Bäume schon schlagreif sind. Junge Fichten bleiben stehen, bis sie ausgewachsen sind.
+- Anleitung und Englisch ergänzt. Keine neuen Spielstand-Felder.
+
 ## v88 — Keine Nagel-Sackgasse mehr
 
 - **Nagelnot:** Liegen weniger als 12 Nägel im Lager und ist noch keine Schmiede besetzt, kommt der Wanderhändler öfter (75 % statt 42 % je Monat), und es ist immer einer mit Nägeln (Böhmen oder Bayern). Die 30 Nägel stehen dann sicher im Angebot.
