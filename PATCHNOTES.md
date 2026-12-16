@@ -1,5 +1,13 @@
 # Patch Notes
 
+## v91 — Bauplatz im Wald wird gerodet
+
+- **Bäume bleiben stehen:** Setzt man einen Bau in den Wald, verschwinden die Bäume nicht mehr. Die Baustelle bleibt offen, bis sie gefällt sind, genau wie bei Felsen (v90).
+- **Wer rodet:** Die Bauleute fällen selbst. Ein ausgewachsener Baum bringt 6 Holz, ein halbwüchsiger 3, ein junger 1. Der Holzfäller nimmt reife Bäume auf Baustellen vor allem anderen, noch vor dem rot markierten Wald.
+- Die Baustelle zeigt „Der Bauplatz wird geräumt: noch N Felsen und Bäume.“
+- Schon begonnene Baustellen aus alten Spielständen sind davon nicht betroffen.
+- Anleitung und Englisch angepasst. Keine neuen Spielstand-Felder.
+
 ## v90 — Bauen auf Felsen
 
 - **Bauen auf Felsen:** Gebäude dürfen jetzt auf Felsen gesetzt werden. Die Baustelle bleibt offen, bis der Platz geräumt ist. Erst dann geht der Bau weiter, Material wird aber schon vorher angeliefert.
