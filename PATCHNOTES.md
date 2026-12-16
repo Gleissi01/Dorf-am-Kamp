@@ -1,5 +1,14 @@
 # Patch Notes
 
+## v90 — Bauen auf Felsen
+
+- **Bauen auf Felsen:** Gebäude dürfen jetzt auf Felsen gesetzt werden. Die Baustelle bleibt offen, bis der Platz geräumt ist. Erst dann geht der Bau weiter, Material wird aber schon vorher angeliefert.
+- **Wer räumt:** Die Bauleute brechen die Felsen selbst (4 Stein je Gang) und tragen den Stein ins Lager. Ein Steinbruch nimmt Felsen auf Baustellen vor allen anderen, auch wenn sie weiter weg liegen.
+- Die Baustelle zeigt „Der Bauplatz wird geräumt: N Felsen im Weg.“
+- **Erzlager** bleiben gesperrt, denn darauf kann man nicht bauen.
+- **Bäume** verschwinden wie bisher, sobald der Bau gesetzt wird.
+- Anleitung und Englisch ergänzt. Keine neuen Spielstand-Felder.
+
 ## v89 — Holzfäller halten sich an die Markierung
 
 - **Fehler:** Rot markierte Bäume zählten nur sechs Felder näher. Weil der Holzfäller keinen Umkreis hat, war fast immer ein unmarkierter Baum bei der Hütte näher, und der markierte Wald blieb stehen.
