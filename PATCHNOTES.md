@@ -1,5 +1,13 @@
 # Patch Notes
 
+## v92 — Vorschau beim Räumen, Bauleute sind keine Steinmetze
+
+- **Gelber Rahmen:** Liegen Bäume oder Felsen auf dem gewählten Platz, ist der Rahmen gelb statt grün. Die Leiste zeigt zum Beispiel „Erst räumen: 2 Bäume und 3 Felsen“.
+- **Ohne Steinbruch** steht dort zusätzlich der Hinweis, dass die Bauleute die Felsen langsam selbst brechen.
+- **Bauleute brechen Felsen langsamer:** 2 Stein je 9 Sekunden. Ein Steinmetz im Steinbruch schafft 3 Stein in 4 Sekunden, ist pro Kopf also rund dreimal so schnell. Ein Steinbruch in der Nähe lohnt sich damit spürbar.
+- Bäume fällen die Bauleute weiter im normalen Tempo.
+- Anleitung und Englisch ergänzt. Keine neuen Spielstand-Felder.
+
 ## v91 — Bauplatz im Wald wird gerodet
 
 - **Bäume bleiben stehen:** Setzt man einen Bau in den Wald, verschwinden die Bäume nicht mehr. Die Baustelle bleibt offen, bis sie gefällt sind, genau wie bei Felsen (v90).
