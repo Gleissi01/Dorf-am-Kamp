@@ -1,5 +1,20 @@
 # Patch Notes
 
+## v94 — Die Durst-Meldung nennt den Grund
+
+- **Bisher** riet die Meldung immer zu einem neuen Brunnen, auch wenn genug da waren.
+- **Jetzt** nennt sie den Grund: kein Brunnen, alle Brunnen verfallen, Weg verbaut, alle im Haus krank oder zu jung, Brunnen zu weit weg (mehr als 20 Felder Fußweg), oder es war nur noch niemand dort.
+- **Durst-Marke oben:** Antippen zeigt alle Gründe mit der Zahl der Leute.
+- **Haus antippen:** Bei Durst steht der Grund direkt unter „Wasser im Haus“.
+- Anleitung und Englisch ergänzt. Keine neuen Spielstand-Felder.
+
+## v93 — Kein Durst mehr neben dem Brunnen
+
+- **Fehler:** Berufstätige gingen erst Wasser holen, wenn das Fass ganz leer war. Drei Bewohner brauchen 3 Eimer je Trinkrunde, ein Gang bringt 10. Nach drei Runden blieb 1 Eimer übrig: zu wenig zum Trinken, aber zu viel zum Losgehen. Das ganze Haus hatte Durst, egal wie viele Brunnen daneben standen.
+- **Jetzt:** Geholt wird, sobald das Wasser nur noch für eine Trinkrunde (fünf Tage) reicht.
+- **Gemessen** an einem echten Spielstand (40 Leute, 6 Brunnen), je 30 Durchläufe über ein Spieljahr: durstige Haushalte je Jahr im Schnitt 25 vorher, 1 nachher. Nahrung, Gulden und Einwohner bleiben gleich.
+- Anleitung und Englisch angepasst. Keine neuen Spielstand-Felder.
+
 ## v92 — Vorschau beim Räumen, Bauleute sind keine Steinmetze
 
 - **Gelber Rahmen:** Liegen Bäume oder Felsen auf dem gewählten Platz, ist der Rahmen gelb statt grün. Die Leiste zeigt zum Beispiel „Erst räumen: 2 Bäume und 3 Felsen“.
