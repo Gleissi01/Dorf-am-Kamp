@@ -1,5 +1,17 @@
 # Patch Notes
 
+## v95 — Brennholz: ehrliche Zahlen und ein Sägewerk, das mitdenkt
+
+- **Neue Marke „Brennholz“ oben:** Von September bis Februar steht dort, wie viel Scheitholz bis März fehlt. Antippen nennt Bedarf, Vorrat und was zu tun ist. Ist genug da, verschwindet sie.
+- **Fehler, falscher Bedarf:** Tipp und Auftrag „Wintervorrat“ verlangten 12 Rundholz je Haus und zählten Scheitholz gar nicht. Gebraucht werden 12 Scheitholz je Haus (Hart: 15), und Rundholz wärmt nur halb so gut. Wer sich an den Auftrag hielt, konnte trotzdem erfrieren.
+- **Fehler, Sägewerk:** Im Fenster war „Nach Bedarf“ markiert, gesägt wurden aber nur Bretter. Bei 80 Brettern stand es still. Jetzt gilt „Nach Bedarf“ wirklich.
+- **Fehler, Holzreserve:** Ab Herbst sperrte die Brennholz-Reserve das Holz auch fürs Hacken von Scheitholz.
+- **„Nach Bedarf“:** Ab September geht fehlendes Brennholz vor. Im Frühling und Sommer bleibt bei wenig Holz etwas für den Bau liegen.
+- **Vorratsgrenze:** Das Sägewerk hörte bei 140 Scheitholz auf. Jetzt wächst die Grenze mit dem Bedarf des Dorfes.
+- Der Dorf-Überblick zeigt „Brennholz bis März“.
+- **Gemessen** an einem echten Spielstand (Hart, 14 Häuser), je 30 Durchläufe über ein Spieljahr ohne Eingriff: 56 Erfrorene vorher, 2 nachher.
+- Anleitung und Englisch ergänzt. Keine neuen Spielstand-Felder.
+
 ## v94 — Die Durst-Meldung nennt den Grund
 
 - **Bisher** riet die Meldung immer zu einem neuen Brunnen, auch wenn genug da waren.
